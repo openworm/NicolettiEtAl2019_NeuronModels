@@ -1,0 +1,216 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="420">
+
+<!-- 0 AWCon_shal: 41.51123379332477 -> 41.51123379332477 (1.6181656416336323 -> 1.6181656416336323)-->
+<rect y="0" width="144" height="18" style="fill:#CD5C5C;stroke-width:0;stroke:rgb(10,10,10)"/>
+<line x1="0" y1="0" x2="0" y2="18" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="18" y1="0" x2="18" y2="18" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="36" y1="0" x2="36" y2="18" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="54" y1="0" x2="54" y2="18" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="72" y1="0" x2="72" y2="18" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="90" y1="0" x2="90" y2="18" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="108" y1="0" x2="108" y2="18" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="126" y1="0" x2="126" y2="18" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<circle cx="65.12698154940539" cy="9.0" r="2" style="stroke:yellow;fill:yellow;stroke-width:2" />
+<text x="147" y="15" fill="black" font-family="Arial" font-size="12">AWCon_shal:  41.5112 S/m^2</text>
+
+<!-- 1 AWCon_egl2: 12.167085767008984 -> 12.167085767008984 (1.085186569448969 -> 1.085186569448969)-->
+<rect y="20" width="144" height="18" style="fill:#CD5C5C;stroke-width:0;stroke:rgb(10,10,10)"/>
+<line x1="0" y1="20" x2="0" y2="38" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="18" y1="20" x2="18" y2="38" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="36" y1="20" x2="36" y2="38" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="54" y1="20" x2="54" y2="38" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="72" y1="20" x2="72" y2="38" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="90" y1="20" x2="90" y2="38" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="108" y1="20" x2="108" y2="38" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="126" y1="20" x2="126" y2="38" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<circle cx="55.53335825008144" cy="29.0" r="2" style="stroke:yellow;fill:yellow;stroke-width:2" />
+<text x="147" y="35" fill="black" font-family="Arial" font-size="12">AWCon_egl2:  12.1671 S/m^2</text>
+
+<!-- 2 AWCon_kvs1: 11.45137483953787 -> 11.45137483953787 (1.05885763072662 -> 1.05885763072662)-->
+<rect y="40" width="144" height="18" style="fill:#CD5C5C;stroke-width:0;stroke:rgb(10,10,10)"/>
+<line x1="0" y1="40" x2="0" y2="58" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="18" y1="40" x2="18" y2="58" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="36" y1="40" x2="36" y2="58" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="54" y1="40" x2="54" y2="58" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="72" y1="40" x2="72" y2="58" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="90" y1="40" x2="90" y2="58" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="108" y1="40" x2="108" y2="58" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="126" y1="40" x2="126" y2="58" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<circle cx="55.05943735307916" cy="49.0" r="2" style="stroke:yellow;fill:yellow;stroke-width:2" />
+<text x="147" y="55" fill="black" font-family="Arial" font-size="12">AWCon_kvs1:  11.4514 S/m^2</text>
+
+<!-- 3 AWCon_kir: 9.304242057124519 -> 9.304242057124519 (0.9686810003775319 -> 0.9686810003775319)-->
+<rect y="60" width="144" height="18" style="fill:#CD5C5C;stroke-width:0;stroke:rgb(10,10,10)"/>
+<line x1="0" y1="60" x2="0" y2="78" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="18" y1="60" x2="18" y2="78" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="36" y1="60" x2="36" y2="78" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="54" y1="60" x2="54" y2="78" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="72" y1="60" x2="72" y2="78" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="90" y1="60" x2="90" y2="78" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="108" y1="60" x2="108" y2="78" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="126" y1="60" x2="126" y2="78" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<circle cx="53.436258006795576" cy="69.0" r="2" style="stroke:yellow;fill:yellow;stroke-width:2" />
+<text x="147" y="75" fill="black" font-family="Arial" font-size="12">AWCon_kir:  9.3042 S/m^2</text>
+
+<!-- 4 AWCon_kqt3: 7.872820202182285 -> 7.872820202182285 (0.8961303332289201 -> 0.8961303332289201)-->
+<rect y="80" width="144" height="18" style="fill:#CD5C5C;stroke-width:0;stroke:rgb(10,10,10)"/>
+<line x1="0" y1="80" x2="0" y2="98" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="18" y1="80" x2="18" y2="98" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="36" y1="80" x2="36" y2="98" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="54" y1="80" x2="54" y2="98" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="72" y1="80" x2="72" y2="98" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="90" y1="80" x2="90" y2="98" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="108" y1="80" x2="108" y2="98" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="126" y1="80" x2="126" y2="98" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<circle cx="52.13034599812057" cy="89.0" r="2" style="stroke:yellow;fill:yellow;stroke-width:2" />
+<text x="147" y="95" fill="black" font-family="Arial" font-size="12">AWCon_kqt3:  7.8728 S/m^2</text>
+
+<!-- 5 AWCon_bk: 1.574564040436457 -> 1.574564040436457 (0.19716032889290133 -> 0.19716032889290133)-->
+<rect y="100" width="144" height="18" style="fill:#CD5C5C;stroke-width:0;stroke:rgb(10,10,10)"/>
+<line x1="0" y1="100" x2="0" y2="118" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="18" y1="100" x2="18" y2="118" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="36" y1="100" x2="36" y2="118" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="54" y1="100" x2="54" y2="118" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="72" y1="100" x2="72" y2="118" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="90" y1="100" x2="90" y2="118" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="108" y1="100" x2="108" y2="118" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="126" y1="100" x2="126" y2="118" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<circle cx="39.54888592007222" cy="109.0" r="2" style="stroke:yellow;fill:yellow;stroke-width:2" />
+<text x="147" y="115" fill="black" font-family="Arial" font-size="12">AWCon_bk:  1.5746 S/m^2</text>
+
+<!-- 6 AWCon_slo1: 1.574564040436457 -> 1.574564040436457 (0.19716032889290133 -> 0.19716032889290133)-->
+<rect y="120" width="144" height="18" style="fill:#CD5C5C;stroke-width:0;stroke:rgb(10,10,10)"/>
+<line x1="0" y1="120" x2="0" y2="138" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="18" y1="120" x2="18" y2="138" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="36" y1="120" x2="36" y2="138" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="54" y1="120" x2="54" y2="138" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="72" y1="120" x2="72" y2="138" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="90" y1="120" x2="90" y2="138" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="108" y1="120" x2="108" y2="138" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="126" y1="120" x2="126" y2="138" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<circle cx="39.54888592007222" cy="129.0" r="2" style="stroke:yellow;fill:yellow;stroke-width:2" />
+<text x="147" y="135" fill="black" font-family="Arial" font-size="12">AWCon_slo1:  1.5746 S/m^2</text>
+
+<!-- 7 AWCon_bk2: 1.4314218549422337 -> 1.4314218549422337 (0.15576764373467633 -> 0.15576764373467633)-->
+<rect y="140" width="144" height="18" style="fill:#CD5C5C;stroke-width:0;stroke:rgb(10,10,10)"/>
+<line x1="0" y1="140" x2="0" y2="158" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="18" y1="140" x2="18" y2="158" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="36" y1="140" x2="36" y2="158" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="54" y1="140" x2="54" y2="158" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="72" y1="140" x2="72" y2="158" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="90" y1="140" x2="90" y2="158" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="108" y1="140" x2="108" y2="158" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="126" y1="140" x2="126" y2="158" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<circle cx="38.803817587224174" cy="149.0" r="2" style="stroke:yellow;fill:yellow;stroke-width:2" />
+<text x="147" y="155" fill="black" font-family="Arial" font-size="12">AWCon_bk2:  1.4314 S/m^2</text>
+
+<!-- 8 AWCon_shak: 1.4314218549422337 -> 1.4314218549422337 (0.15576764373467633 -> 0.15576764373467633)-->
+<rect y="160" width="144" height="18" style="fill:#CD5C5C;stroke-width:0;stroke:rgb(10,10,10)"/>
+<line x1="0" y1="160" x2="0" y2="178" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="18" y1="160" x2="18" y2="178" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="36" y1="160" x2="36" y2="178" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="54" y1="160" x2="54" y2="178" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="72" y1="160" x2="72" y2="178" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="90" y1="160" x2="90" y2="178" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="108" y1="160" x2="108" y2="178" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="126" y1="160" x2="126" y2="178" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<circle cx="38.803817587224174" cy="169.0" r="2" style="stroke:yellow;fill:yellow;stroke-width:2" />
+<text x="147" y="175" fill="black" font-family="Arial" font-size="12">AWCon_shak:  1.4314 S/m^2</text>
+
+<!-- 9 AWCon_slo2: 1.4314218549422337 -> 1.4314218549422337 (0.15576764373467633 -> 0.15576764373467633)-->
+<rect y="180" width="144" height="18" style="fill:#CD5C5C;stroke-width:0;stroke:rgb(10,10,10)"/>
+<line x1="0" y1="180" x2="0" y2="198" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="18" y1="180" x2="18" y2="198" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="36" y1="180" x2="36" y2="198" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="54" y1="180" x2="54" y2="198" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="72" y1="180" x2="72" y2="198" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="90" y1="180" x2="90" y2="198" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="108" y1="180" x2="108" y2="198" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="126" y1="180" x2="126" y2="198" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<circle cx="38.803817587224174" cy="189.0" r="2" style="stroke:yellow;fill:yellow;stroke-width:2" />
+<text x="147" y="195" fill="black" font-family="Arial" font-size="12">AWCon_slo2:  1.4314 S/m^2</text>
+
+<!-- 10 AWCon_sk: 0.8588531129653401 -> 0.8588531129653401 (-0.06608110588168012 -> -0.06608110588168012)-->
+<rect y="200" width="144" height="18" style="fill:#CD5C5C;stroke-width:0;stroke:rgb(10,10,10)"/>
+<line x1="0" y1="200" x2="0" y2="218" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="18" y1="200" x2="18" y2="218" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="36" y1="200" x2="36" y2="218" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="54" y1="200" x2="54" y2="218" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="72" y1="200" x2="72" y2="218" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="90" y1="200" x2="90" y2="218" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="108" y1="200" x2="108" y2="218" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="126" y1="200" x2="126" y2="218" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<circle cx="34.810540094129756" cy="209.0" r="2" style="stroke:yellow;fill:yellow;stroke-width:2" />
+<text x="147" y="215" fill="black" font-family="Arial" font-size="12">AWCon_sk:  0.8589 S/m^2</text>
+
+<!-- 11 AWCon_egl19: 22.18703875160462 -> 22.18703875160462 (1.3460993419049678 -> 1.3460993419049678)-->
+<rect y="220" width="144" height="18" style="fill:#8FBC8F;stroke-width:0;stroke:rgb(10,10,10)"/>
+<line x1="0" y1="220" x2="0" y2="238" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="18" y1="220" x2="18" y2="238" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="36" y1="220" x2="36" y2="238" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="54" y1="220" x2="54" y2="238" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="72" y1="220" x2="72" y2="238" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="90" y1="220" x2="90" y2="238" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="108" y1="220" x2="108" y2="238" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="126" y1="220" x2="126" y2="238" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<circle cx="60.22978815428942" cy="229.0" r="2" style="stroke:yellow;fill:yellow;stroke-width:2" />
+<text x="147" y="235" fill="black" font-family="Arial" font-size="12">AWCon_egl19:  22.187 S/m^2</text>
+
+<!-- 12 AWCon_unc2: 14.314218549422336 -> 14.314218549422336 (1.1557676437346762 -> 1.1557676437346762)-->
+<rect y="240" width="144" height="18" style="fill:#8FBC8F;stroke-width:0;stroke:rgb(10,10,10)"/>
+<line x1="0" y1="240" x2="0" y2="258" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="18" y1="240" x2="18" y2="258" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="36" y1="240" x2="36" y2="258" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="54" y1="240" x2="54" y2="258" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="72" y1="240" x2="72" y2="258" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="90" y1="240" x2="90" y2="258" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="108" y1="240" x2="108" y2="258" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="126" y1="240" x2="126" y2="258" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<circle cx="56.803817587224174" cy="249.0" r="2" style="stroke:yellow;fill:yellow;stroke-width:2" />
+<text x="147" y="255" fill="black" font-family="Arial" font-size="12">AWCon_unc2:  14.3142 S/m^2</text>
+
+<!-- 13 AWCon_cca: 10.019952984595633 -> 10.019952984595633 (1.0008656837489331 -> 1.0008656837489331)-->
+<rect y="260" width="144" height="18" style="fill:#8FBC8F;stroke-width:0;stroke:rgb(10,10,10)"/>
+<line x1="0" y1="260" x2="0" y2="278" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="18" y1="260" x2="18" y2="278" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="36" y1="260" x2="36" y2="278" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="54" y1="260" x2="54" y2="278" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="72" y1="260" x2="72" y2="278" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="90" y1="260" x2="90" y2="278" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="108" y1="260" x2="108" y2="278" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="126" y1="260" x2="126" y2="278" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<circle cx="54.0155823074808" cy="269.0" r="2" style="stroke:yellow;fill:yellow;stroke-width:2" />
+<text x="147" y="275" fill="black" font-family="Arial" font-size="12">AWCon_cca:  10.02 S/m^2</text>
+
+<!-- 14 AWCon_leak: 3.8648390083440307 -> 3.8648390083440307 (0.5871314078936636 -> 0.5871314078936636)-->
+<rect y="280" width="144" height="18" style="fill:#A9A9A9;stroke-width:0;stroke:rgb(10,10,10)"/>
+<line x1="0" y1="280" x2="0" y2="298" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="18" y1="280" x2="18" y2="298" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="36" y1="280" x2="36" y2="298" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="54" y1="280" x2="54" y2="298" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="72" y1="280" x2="72" y2="298" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="90" y1="280" x2="90" y2="298" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="108" y1="280" x2="108" y2="298" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="126" y1="280" x2="126" y2="298" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<circle cx="46.56836534208595" cy="289.0" r="2" style="stroke:yellow;fill:yellow;stroke-width:2" />
+<text x="147" y="295" fill="black" font-family="Arial" font-size="12">AWCon_leak:  3.8648 S/m^2</text>
+
+<!-- 15 AWCon_nca: 0.7872820202182285 -> 0.7872820202182285 (-0.10386966677107987 -> -0.10386966677107987)-->
+<rect y="300" width="144" height="18" style="fill:#A9A9A9;stroke-width:0;stroke:rgb(10,10,10)"/>
+<line x1="0" y1="300" x2="0" y2="318" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="18" y1="300" x2="18" y2="318" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="36" y1="300" x2="36" y2="318" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="54" y1="300" x2="54" y2="318" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="72" y1="300" x2="72" y2="318" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="90" y1="300" x2="90" y2="318" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="108" y1="300" x2="108" y2="318" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<line x1="126" y1="300" x2="126" y2="318" style="stroke:rgb(100,100,100);stroke-width:0.5" />
+<circle cx="34.13034599812056" cy="309.0" r="2" style="stroke:yellow;fill:yellow;stroke-width:2" />
+<text x="147" y="315" fill="black" font-family="Arial" font-size="12">AWCon_nca:  0.7873 S/m^2</text>
+<text x="48.0" y="330.0" fill="black" font-family="Arial" font-size="12">E K = -80 mV</text>
+<text x="48.0" y="350.0" fill="black" font-family="Arial" font-size="12">E Ca = 60 mV</text>
+<text x="48.0" y="370.0" fill="black" font-family="Arial" font-size="12">E pas = -80 mV (AWCon_leak)</text>
+<text x="48.0" y="390.0" fill="black" font-family="Arial" font-size="12">E pas = 30 mV (AWCon_nca)</text>
+<text x="48.0" y="410.0" fill="black" font-family="Arial" font-size="12">C (all) = 0.04437407750320924 F_per_m2</text>
+</svg>

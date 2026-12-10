@@ -32,3 +32,6 @@ arm64
 /NeuroML2/*.hoc
 /NeuroML2/*.mod
 /NeuroML2/*_nrn.py
+/.DS_Store
+/NeuroML2/AWCon.cell.nml_channeldens.svg
+/NeuroML2/__pycache__
